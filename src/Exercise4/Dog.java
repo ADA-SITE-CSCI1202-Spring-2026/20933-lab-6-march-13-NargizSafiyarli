@@ -4,7 +4,7 @@ public class Dog extends Animal {
     private String breed;
 
     public Dog(String animalName, String ownerName, int age, String breed) {
-        super(animalName, ownerName, age); // calls Exercise4.Animal constructor
+        super(animalName, ownerName, age); 
         this.breed = breed;
     }
     public String getBreed() {
